@@ -1,7 +1,8 @@
 ---
-layout: post
 title: "Code first or design first: the API debate in the age of AI"
 ---
+
+## Code first or design first: the API debate in the age of AI
 
 For years, choosing between *code first* and *design first* for an API was mostly a question of how much pain you were ready to accept, and when.
 With AI coding assistants, the cost of that pain has moved.
