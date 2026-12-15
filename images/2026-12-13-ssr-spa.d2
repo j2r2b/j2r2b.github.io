@@ -1,0 +1,20 @@
+...@2026-12-13-ssr-style
+
+title: Single page application {near: top-center; shape: text; style.font-size: 32; style.font-color: "#474747"}
+
+browser: "Browser\nsingle page app" {class: client; icon: icons/browser.svg}
+integrations: Integrations {
+  class: backend
+  cli: CLI tool {class: client; icon: icons/terminal.svg}
+  middleware: Middleware {class: client; icon: icons/gears.svg}
+}
+
+backend: Backend {
+  class: backend
+  api: "API layer\nREST, gRPC, GraphQL" {class: api}
+  db: Database {class: db}
+  api -> db {class: call}
+}
+
+browser -> backend.api: HTTP {class: http}
+integrations -> backend.api: HTTP {class: http}

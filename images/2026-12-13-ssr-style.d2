@@ -1,0 +1,25 @@
+# Shared style of the diagrams of the post 2026-12-13-ssr-complete-api.
+vars: {
+  d2-config: {
+    sketch: true
+    layout-engine: dagre
+    pad: 20
+  }
+}
+direction: down
+# Colours of the blog theme (jekyll-theme-architect): blues #2879d0 / #275da1 / #9ddcff / #dbe7f3 /
+# #f2f8fc, greys #474747 / #666 / #999 / #ddd / #fafafa, the teal #008080 and the red #d14 of its code highlighting.
+style.fill: transparent
+classes: {
+  # Clients are drawn as their icon (icons/*.svg), with the label underneath.
+  client: {shape: image; width: 72; height: 72; style: {font-color: "#474747"; font-size: 18}}
+  backend: {style: {fill: "#fafafa"; stroke: "#999999"; stroke-dash: 4; font-color: "#999999"; font-size: 18}}
+  api: {style: {fill: "#9ddcff"; stroke: "#275da1"; font-color: "#275da1"; font-size: 22; bold: true}}
+  ssr: {style: {fill: "#ebebeb"; stroke: "#666666"; font-color: "#474747"; font-size: 22; bold: true}}
+  service: {style: {fill: "#e0f2f2"; stroke: "#008080"; font-color: "#006666"; font-size: 22; bold: true}}
+  db: {shape: cylinder; style: {fill: "#ffffff"; stroke: "#666666"; font-color: "#474747"; font-size: 18}}
+  http: {style: {stroke: "#2879d0"; stroke-dash: 5; stroke-width: 3; font-color: "#2879d0"; font-size: 16}}
+  call: {style: {stroke: "#666666"; stroke-width: 3}}
+  bad: {style: {stroke: "#dd1144"; stroke-width: 3; font-color: "#dd1144"; font-size: 18}}
+  good: {style: {stroke: "#275da1"; stroke-width: 5; font-color: "#275da1"; font-size: 18}}
+}

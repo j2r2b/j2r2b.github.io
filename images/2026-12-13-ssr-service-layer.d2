@@ -1,0 +1,24 @@
+...@2026-12-13-ssr-style
+
+title: "Option 1: a common service layer" {near: top-center; shape: text; style.font-size: 32; style.font-color: "#474747"}
+
+browser: "Browser\nHTML pages" {class: client; icon: icons/browser.svg}
+integrations: Integrations {
+  class: backend
+  cli: CLI tool {class: client; icon: icons/terminal.svg}
+  middleware: Middleware {class: client; icon: icons/gears.svg}
+}
+
+backend: Backend {
+  class: backend
+  ssr: SSR layer {class: ssr}
+  api: API layer {class: api}
+  service: Service layer {class: service}
+  db: Database {class: db}
+  ssr -> service {class: call}
+  api -> service {class: call}
+  service -> db {class: call}
+}
+
+browser <-> backend.ssr: "pages, form posts" {class: http}
+integrations -> backend.api: HTTP {class: http}
